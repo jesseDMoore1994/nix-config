@@ -226,11 +226,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795325060,
-        "narHash": "sha256-XYoMPsqRFZ6jOaYI1KAAu8fzqif4tkCX8mhEKrViDXQ=",
+        "lastModified": 1796054176,
+        "narHash": "sha256-x/SIRUpSU0EhjeubHPUexVVUCHiPXn2sgLF+W106x8M=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "6480d7d8533b88c78cc6dcda395ab89cd546e450",
+        "rev": "8427ce843886296bcba163ed3c6ed4368a676362",
         "type": "github"
       },
       "original": {
@@ -332,11 +332,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795952626,
-        "narHash": "sha256-OWdmQ/qRxmV4mm77AD/uJapJo11rqtjVoB0IZKKG21U=",
+        "lastModified": 1796022594,
+        "narHash": "sha256-Qe8pt4CGwko+PM9q69RPUXo2SzxUH7IRA0hUMj6rzn4=",
         "owner": "Mic92",
         "repo": "nix-index-database",
-        "rev": "c0407c1190fdae51c48d00ee363f04966700007d",
+        "rev": "dc814325a5da6712f1eaa5f99cfa5f9ce4aa3cb5",
         "type": "github"
       },
       "original": {
@@ -662,11 +662,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1796008070,
-        "narHash": "sha256-KBbV4eaGmF5h0YbCQu9Y2xvcToFbLZHaY4sn5U2eQyg=",
+        "lastModified": 1796120323,
+        "narHash": "sha256-V4jIo5GBpL6aud063eZzkYLGMCt9N3rRvcXXMpJ54A4=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "f2f82b790e8cd9b08c76a063000b65fc4dfdadbd",
+        "rev": "19e17c0b87ee9e2f6431a8884ce984c05d981990",
         "type": "github"
       },
       "original": {
@@ -695,11 +695,11 @@
         "sops-nix": "sops-nix"
       },
       "locked": {
-        "lastModified": 1795949118,
-        "narHash": "sha256-kU2YPv4pmjHaVRrXpwj7Ohr1a2Xov7c1sNdrnmWgFhE=",
+        "lastModified": 1796109076,
+        "narHash": "sha256-iidyw1kFelL6BXq2vD3TVhIaFdx+B1Fw04hF5zJB3nA=",
         "ref": "refs/heads/main",
-        "rev": "68a8e30f3fa9783cc6ae700100d64b37f09bfbcd",
-        "revCount": 3255,
+        "rev": "2212e6dc10b29e21fac22c6b546bcfdccad208cb",
+        "revCount": 3257,
         "type": "git",
         "url": "https://codeberg.org/adingbatponder/reticulum_nixos_flake.git"
       },
@@ -851,11 +851,11 @@
     "zellij": {
       "flake": false,
       "locked": {
-        "lastModified": 1795813775,
-        "narHash": "sha256-3wD1GeaUBiya00Xxd6FBjPjwQFltMb/buh6WLJefbb0=",
+        "lastModified": 1796052610,
+        "narHash": "sha256-UmQggK4LdO/crw1qMdX25Z/y+Bl6Fznp5aa3aWms6k0=",
         "owner": "zellij-org",
         "repo": "zellij",
-        "rev": "29fbeb1cf6c4aa3689989824ed49f5d521bd934a",
+        "rev": "793aa6145de71ea46a4ce2b5344a065ae29cb1b0",
         "type": "github"
       },
       "original": {
