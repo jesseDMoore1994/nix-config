@@ -594,11 +594,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1796087880,
-        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "lastModified": 1796541329,
+        "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
         "type": "github"
       },
       "original": {
@@ -662,11 +662,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1796611278,
-        "narHash": "sha256-dJDLIvL+RSExA4tLFURmFkgW1IOLyZ38Xf1vCZ2fP4c=",
+        "lastModified": 1796797332,
+        "narHash": "sha256-3rN2X5w5yPK2d+OsgND1c7NGkosh/GICKIog2yjV+J0=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "e597f659bcc72ccb686639bdac83c1a5f013b0ad",
+        "rev": "b761db0551b66463b560053012503df52003ee6a",
         "type": "github"
       },
       "original": {
@@ -695,11 +695,11 @@
         "sops-nix": "sops-nix"
       },
       "locked": {
-        "lastModified": 1796463333,
-        "narHash": "sha256-SkKl1IVRbmAo+0T/rXLIjMIV/xfE8eD0pxgaKVZWvAQ=",
+        "lastModified": 1796739026,
+        "narHash": "sha256-VAXfQnEbgpvHicDHeEtV6jvgvUGr8TcKSlK2hwOLxdM=",
         "ref": "refs/heads/main",
-        "rev": "d6493771300100f702a628a003029d0e0959e3bb",
-        "revCount": 3264,
+        "rev": "37950bfae6a527655916badcef3d97e1121aeed1",
+        "revCount": 3288,
         "type": "git",
         "url": "https://codeberg.org/adingbatponder/reticulum_nixos_flake.git"
       },
@@ -802,11 +802,11 @@
         "nixpkgs": "nixpkgs_6"
       },
       "locked": {
-        "lastModified": 1796303628,
-        "narHash": "sha256-iTiR9jR4eQz71CPCpaVSbSRzKqRfwcEDDriQ+GNHLio=",
+        "lastModified": 1796436265,
+        "narHash": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc=",
         "owner": "Mic92",
         "repo": "sops-nix",
-        "rev": "d797e27c9d03344ffafabb8552549441517b04df",
+        "rev": "c60841d57ffe90c58b845298e873b63cca15afdd",
         "type": "github"
       },
       "original": {
@@ -851,11 +851,11 @@
     "zellij": {
       "flake": false,
       "locked": {
-        "lastModified": 1796604711,
-        "narHash": "sha256-o43jXWxid65GM1+0oGoD03GwFekZJVIbvg49YwKI3dg=",
+        "lastModified": 1796764786,
+        "narHash": "sha256-dvoUcMthxgyqhu8BArT6DGTZtajAyVZq5iuocPJ4V2Y=",
         "owner": "zellij-org",
         "repo": "zellij",
-        "rev": "fd815c493dfb8bc480aa49fddbca99618bfe9d54",
+        "rev": "6322bf0b7081ca3e188da15bd6573b0b38abb897",
         "type": "github"
       },
       "original": {
