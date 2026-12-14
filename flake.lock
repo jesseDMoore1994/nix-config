@@ -332,11 +332,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796554698,
-        "narHash": "sha256-HD+gzu9E9NDrh3T5CaZiCwP5JRKhu3PpNLgGcw9EtDk=",
+        "lastModified": 1797180189,
+        "narHash": "sha256-hhm/mu8BU4J3NYffSz8I7B/NChaKE8M5kbU0f/xFMGY=",
         "owner": "Mic92",
         "repo": "nix-index-database",
-        "rev": "8b44a868d76dad6f757029e918541b3803a3539d",
+        "rev": "994c41041a6b4f1e58d01fe07f69a881553678e7",
         "type": "github"
       },
       "original": {
@@ -662,11 +662,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1797153827,
-        "narHash": "sha256-ur+L7kHH4LVy8H+C6NwqUmu50kXD/CYSTF88+HGW+iY=",
+        "lastModified": 1797241809,
+        "narHash": "sha256-ez47IdH+l8VD4Zee2Kw2Fy2qycMNY1QB++iWdIgem9M=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "a55bc701ceed58949f8552b58f9829ebca3e38d7",
+        "rev": "83d797d9ef88aa791ae0ae072d81ba34d4e55a16",
         "type": "github"
       },
       "original": {
@@ -695,11 +695,11 @@
         "sops-nix": "sops-nix"
       },
       "locked": {
-        "lastModified": 1797093646,
-        "narHash": "sha256-2reUOKFf8EMWyeBYlbbtvW+wO0lsRQlSBU9XLpJ9iIU=",
+        "lastModified": 1797197900,
+        "narHash": "sha256-4iVKkz7pyOOipN680SGMC7EdNoTHkJw9A6J/mT9IRPQ=",
         "ref": "refs/heads/main",
-        "rev": "bb1cd24226f2656a32dbfbd27ad4d01fbfb1a0a0",
-        "revCount": 3309,
+        "rev": "99bfc9964569dd28db6f4886738501132ef578a4",
+        "revCount": 3313,
         "type": "git",
         "url": "https://codeberg.org/adingbatponder/reticulum_nixos_flake.git"
       },
@@ -851,11 +851,11 @@
     "zellij": {
       "flake": false,
       "locked": {
-        "lastModified": 1797095712,
-        "narHash": "sha256-obpqBZN118CadXskULJpio8RGRA7zQGK/OhgnlKQ5Uw=",
+        "lastModified": 1797201181,
+        "narHash": "sha256-281gPOB3m9xm8NBsoNiYwpoSjqyE1DdcfEXcgmBFWbQ=",
         "owner": "zellij-org",
         "repo": "zellij",
-        "rev": "6eca360c41dc898d03d21e95229c07a03824adea",
+        "rev": "1750739d963c070716e1505c34c159f843b27ffa",
         "type": "github"
       },
       "original": {
