@@ -662,11 +662,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1797556523,
-        "narHash": "sha256-Mhw4j4zG+OYcnx02dhV3RNseYTBJdUE91cyaggmoCCw=",
+        "lastModified": 1797641132,
+        "narHash": "sha256-FILWe7gZA8xLcaUQ0nN4z7A4eiGL1LQsWCYvxr7xZcw=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "df73d16971de324a0a1f609c329938c149d77317",
+        "rev": "88d1b29c6c8bb58ae3de61e4b9cd891385461cd1",
         "type": "github"
       },
       "original": {
@@ -695,11 +695,11 @@
         "sops-nix": "sops-nix"
       },
       "locked": {
-        "lastModified": 1797499900,
-        "narHash": "sha256-Z5GNl5P8QsKQEiQfC4ZHtLrTi+K2Tp0+YvMoq11DMRg=",
+        "lastModified": 1797609515,
+        "narHash": "sha256-5z+6Qt3Vi66H6AJArg8lHK9XNlOS8b0LhLCnbLRMqCI=",
         "ref": "refs/heads/main",
-        "rev": "a57e4467038598c5795c70120c8d0fc2a8e75027",
-        "revCount": 3351,
+        "rev": "d42247c29846408ffc44c553a9485094ad339fac",
+        "revCount": 3377,
         "type": "git",
         "url": "https://codeberg.org/adingbatponder/reticulum_nixos_flake.git"
       },
@@ -851,11 +851,11 @@
     "zellij": {
       "flake": false,
       "locked": {
-        "lastModified": 1797550896,
-        "narHash": "sha256-qm91QkKc6hWECq8hTWKr72llKi0FDiz15i18TGsNdww=",
+        "lastModified": 1797626650,
+        "narHash": "sha256-ESyT/TjdqqYCPq98J2csfWTXCHWNRV4sX6aqaV6RomA=",
         "owner": "zellij-org",
         "repo": "zellij",
-        "rev": "f371def59e872a7c7bd8257f735f447b80bb4530",
+        "rev": "ffc52e2e4ddb7896b264f5b4b91566d6d7e6fbd9",
         "type": "github"
       },
       "original": {
