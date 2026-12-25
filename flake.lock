@@ -662,11 +662,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1797990669,
-        "narHash": "sha256-00ZCdCF0zQ5KpY1lJjz2xj2fX3lPYIv0SKjb7XG6HwE=",
+        "lastModified": 1798164386,
+        "narHash": "sha256-LFnpf/90PibHmOn8n4vstCK/BphIEAUsNuG7jOuAVOs=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "0c720612a3fcbb1c0726a722e2441a1a8ece2a14",
+        "rev": "97639b428d5a480ecbf4bd7acee36882fac4e719",
         "type": "github"
       },
       "original": {
@@ -851,11 +851,11 @@
     "zellij": {
       "flake": false,
       "locked": {
-        "lastModified": 1797982819,
-        "narHash": "sha256-2Ho/s1CajOvUPfH3qAwl5ktEQzTVZYaQpDUOSlEmqbI=",
+        "lastModified": 1798019613,
+        "narHash": "sha256-UjCJ1Vkjg/sO0ms/CfHeg/0VD/GCoaV4McLfKy7eUHA=",
         "owner": "zellij-org",
         "repo": "zellij",
-        "rev": "9555a77e4e548eeb0ca0c2253d1aacfdbd0d8b3d",
+        "rev": "f9f665b2fd9246c91a6071ac755ba2aca4de28fe",
         "type": "github"
       },
       "original": {
