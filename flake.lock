@@ -662,11 +662,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1798250460,
-        "narHash": "sha256-f7fCnTU+ERiOqGqNwMjKROYpzJXmM7OCf3xi62GI5AQ=",
+        "lastModified": 1798333129,
+        "narHash": "sha256-8fKXelasH+YKNM1H/6TSjQxwpZe0BgQIqOVj1NY3CUw=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "60cf3e45c954e67547ed9d919e0f2a07fefbc067",
+        "rev": "a7ee7d2d0e7aee6533ad98d4c1f2069517e9d847",
         "type": "github"
       },
       "original": {
