@@ -578,11 +578,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1798067562,
-        "narHash": "sha256-A6OQcR0uixYqRPYj4NhukmyBaryzfQWWkq9LRHEUMyI=",
+        "lastModified": 1798352416,
+        "narHash": "sha256-e0jogXX42wvpUDI79vi/0GgBs1K/xAJu6daHdp/55ac=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "90465a9eff07498f9617c2a97f2a048a421ea0e7",
+        "rev": "505a3d0ea1cff0c36bfe65abd7497257969d9071",
         "type": "github"
       },
       "original": {
@@ -662,11 +662,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1798422842,
-        "narHash": "sha256-HnK3vopDy1M346oajcJ1kLKycOIG3MJC7auAuLueKic=",
+        "lastModified": 1798517170,
+        "narHash": "sha256-T/ospeSZfAEpkk4vRQp/Bfa7YK1OWbCPbwXMT2AMmqY=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "1fb7e1a86b1551a89ed68d5e6f5cea970bd6b652",
+        "rev": "0ff19624f9c5aeba529434d6d8465056604f6f97",
         "type": "github"
       },
       "original": {
@@ -695,11 +695,11 @@
         "sops-nix": "sops-nix"
       },
       "locked": {
-        "lastModified": 1798409389,
-        "narHash": "sha256-N47H5YZXE9DBmKvuJOGPsnuZdHNXAGcDFAsXZRCXplA=",
+        "lastModified": 1798453200,
+        "narHash": "sha256-8Twwbycln3ukQC3zwQagQAZdEuyKpO67i7/gGOuq83k=",
         "ref": "refs/heads/main",
-        "rev": "0aba7c261822bb8c60035db211363bf7a4e83c7d",
-        "revCount": 3387,
+        "rev": "ecf38a2ef3c5f9eed080b5dff90ffc1060fc4f09",
+        "revCount": 3391,
         "type": "git",
         "url": "https://codeberg.org/adingbatponder/reticulum_nixos_flake.git"
       },
